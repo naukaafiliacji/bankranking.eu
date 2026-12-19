@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bankranking.eu/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://bankranking.eu/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://bankranking.eu/about/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/accessibility/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/bank-accounts/</loc><lastmod>2026-11-01</lastmod></url>
@@ -18,7 +18,7 @@
   <url><loc>https://bankranking.eu/es/banking/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://bankranking.eu/es/investing/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/es/saving/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://bankranking.eu/espanol/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://bankranking.eu/espanol/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://bankranking.eu/espanol/bank-accounts/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://bankranking.eu/espanol/brokers/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://bankranking.eu/espanol/business-accounts/</loc><lastmod>2026-11-01</lastmod></url>
@@ -60,7 +60,7 @@
   <url><loc>https://bankranking.eu/it/banking/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/it/investing/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/it/saving/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://bankranking.eu/italiano/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://bankranking.eu/italiano/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://bankranking.eu/italiano/bank-accounts/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://bankranking.eu/italiano/brokers/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://bankranking.eu/italiano/business-accounts/</loc><lastmod>2026-11-01</lastmod></url>
@@ -105,7 +105,7 @@
   <url><loc>https://bankranking.eu/pl/banking/best-september-2026/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/pl/investing/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://bankranking.eu/pl/saving/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://bankranking.eu/polski/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://bankranking.eu/polski/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://bankranking.eu/polski/bank-accounts/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://bankranking.eu/polski/brokers/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://bankranking.eu/polski/business-accounts/</loc><lastmod>2026-11-01</lastmod></url>
@@ -158,7 +158,7 @@
   <url><loc>https://bankranking.eu/espanol/condiciones/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://bankranking.eu/espanol/afiliacion/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://bankranking.eu/espanol/colaboracion/</loc><lastmod>2026-10-20</lastmod></url>
-<url><loc>https://bankranking.eu/news/</loc><lastmod>2026-11-07</lastmod></url>
+<url><loc>https://bankranking.eu/news/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://bankranking.eu/news/usdc-significant-token-october-2026/</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://bankranking.eu/news/eba-work-programme-2027/</loc><lastmod>2026-11-01</lastmod></url>
 <url><loc>https://bankranking.eu/news/digital-euro-innovation-september-2026/</loc><lastmod>2026-11-01</lastmod></url>
@@ -185,4 +185,20 @@
 <url><loc>https://bankranking.eu/news/eba-non-eu-banks-market-share-november-2026/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://bankranking.eu/news/ecb-financial-stability-review-ai-november-2026/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://bankranking.eu/news/eu-clears-unicredit-commerzbank-acquisition-november-2026/</loc><lastmod>2026-11-23</lastmod></url>
+<url><loc>https://bankranking.eu/news/italy-inflation-savings-outlook-december-2026/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/italy-inflation-savings-outlook-december-2026/pl/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/italy-inflation-savings-outlook-december-2026/es/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/italy-inflation-savings-outlook-december-2026/it/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/ecb-december-2026-interest-rates/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/ecb-december-2026-interest-rates/pl/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/ecb-december-2026-interest-rates/es/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/ecb-december-2026-interest-rates/it/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/poland-elixir-christmas-transfers-2026/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/poland-elixir-christmas-transfers-2026/pl/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/poland-elixir-christmas-transfers-2026/es/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/poland-elixir-christmas-transfers-2026/it/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/spain-redsys-card-security-december-2026/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/spain-redsys-card-security-december-2026/pl/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/spain-redsys-card-security-december-2026/es/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://bankranking.eu/news/spain-redsys-card-security-december-2026/it/</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>

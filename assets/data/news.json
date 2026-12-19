@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-11-23",
+  "preparedAt": "2026-12-19",
   "articles": [
     {
       "slug": "eba-taxonomy-disclosures-july-2026",
@@ -14,7 +14,8 @@
         "The paper covered indicators for banks and investment firms, including fee income, trading activities and group reporting. It was a consultation step towards technical advice, rather than a new sustainability label for retail accounts.",
         "For an account customer, a bank's environmental reporting and the terms of a particular product answer different questions. A sustainability claim does not explain whether a card carries an annual charge or which transactions are included.",
         "Our view: readers should be able to inspect both. Look for a clearly defined environmental claim and its supporting disclosure, then assess the account's ordinary costs independently. This July announcement alone cannot establish whether any named account meets a customer's environmental preferences."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "digital-euro-pilot-providers-july-2026",
@@ -29,7 +30,8 @@
         "The planned exercise will run for 12 months from the second half of 2027. It will test technical functions, operating processes and user experience in a controlled environment involving central bank staff and selected merchants.",
         "The beta digital euro used in the pilot will not have legal-tender status. Selection therefore does not mean that customers can already open a public digital euro account with a participating provider.",
         "For people comparing current accounts, the useful distinction is between a future payment project and a service available today. Our view is to evaluate a bank on the tariff, payment functions and support it currently offers, while following the pilot for evidence of future capabilities."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "bank-lending-survey-july-2026",
@@ -44,7 +46,8 @@
         "Risk perceptions and reduced willingness to take risk were important drivers. Demand for business loans rose slightly, while demand from households weakened. These are survey measures of changes, not the percentage of all applications rejected.",
         "A current account and a credit decision should not be treated as the same product choice. Opening an account does not establish that a customer will qualify for an overdraft or a future loan.",
         "Our view: assess the payment account on its own terms first. If credit is important, obtain a separate eligibility assessment and written offer. A sector-wide survey helps explain the environment, but cannot predict a particular bank's decision on an individual application."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "euro-area-card-payments-july-2026",
@@ -59,7 +62,8 @@
         "Contactless card payments increased by 11.9% compared with the same period a year earlier. The figures describe a past reporting period; they are not a July 2026 count of transactions.",
         "For an account comparison, the practical point is that the card deserves its own line. An account can have no monthly maintenance charge while a particular physical card, replacement or delivery still costs money.",
         "Our view: start with the card you actually need. Compare virtual and physical access, recurring charges and the operations you use. Aggregate payment popularity does not make every paid card worthwhile, and it does not remove the need to check the provider's tariff."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "financial-supervisors-frontier-ai-july-2026",
@@ -74,7 +78,8 @@
         "The statement emphasises governance, risk management, prevention, detection and response. It also discusses oversight of critical technology providers under DORA. It does not announce a ban on AI use in banking.",
         "For customers, the presence of an AI feature in a banking app says little on its own about reliability or accountability. Convenient automation and access to a clear support route need to be assessed separately.",
         "Our view: when choosing a digital account, consider how you would freeze a card, recover access and contact the provider if an automated process went wrong. Those are practical service questions. This supervisory statement is an industry risk signal, rather than a security rating of any individual bank or app."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "monetary-data-july-2026-release",
@@ -89,7 +94,8 @@
         "Its publication date and reference month are different. That distinction matters when reading financial headlines: an August announcement can describe July activity, and later statistical releases may revise the picture.",
         "A saver cannot read an available account interest rate directly from a monetary aggregate. Choosing a product still requires the provider's own rate, conditions, balance limits and applicable period.",
         "Our view: use central bank statistics to understand the wider environment, then return to the product document for an actual comparison. Record the date of both sources. An account's advertised rate, a central bank policy rate and the growth rate of money describe different things and should not be presented as interchangeable."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "digital-euro-merchant-pilot-september-2026",
@@ -104,7 +110,8 @@
         "The announcement sets an application deadline of 27 October 2026 at 17:00 CET. The planned 12-month pilot begins in the second half of 2027 and uses a beta payment environment to examine functionality and user experience.",
         "A merchant call is a preparation milestone. It does not mean that digital euro acceptance is already a standard feature available through every business bank account.",
         "Our view: businesses comparing accounts today should distinguish existing acceptance services from announced experiments. Current charges, settlement arrangements and support remain the immediate comparison points. Pilot feedback may inform a future product, but it is not a substitute for a provider's live service description. Readers considering participation should consult the official call for its complete eligibility and application requirements."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eba-third-party-risk-september-2026",
@@ -119,7 +126,8 @@
         "The guidelines address the relationship from assessment and contracting through monitoring and exit planning, across ICT and non-ICT services. The EBA describes a two-year transitional period and alignment with the broader DORA framework.",
         "Customers usually see a bank's brand and app, rather than its supplier network. A polished interface therefore cannot answer every question about how the service would respond to a disruption.",
         "Our view: compare usable support and recovery routes alongside fees. Ask where service notices appear and how to reach the provider if the normal app is unavailable. These guidelines concern institutions' risk management; they are not evidence that a particular bank has suffered an outage or that a named supplier is unsafe."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "consumer-inflation-expectations-august-2026",
@@ -134,7 +142,8 @@
         "Expected nominal income growth was unchanged at 1.0%, while expected spending growth remained 3.6%. These results describe what surveyed consumers expected, not an official forecast or the eventual inflation outcome.",
         "For household banking decisions, the difference between nominal interest and purchasing power deserves attention. A headline savings rate alone cannot explain how a balance's real value will change.",
         "Our view: keep everyday account costs and savings returns visible as separate figures. A welcome benefit is also different from a recurring return. Use the survey as context for financial uncertainty, while checking each product's actual rate, term and restrictions rather than treating an expectation as a guaranteed result."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "future-euro-banknotes-survey-september-2026",
@@ -149,7 +158,8 @@
         "Responses will inform the design process alongside other assessments. The announcement envisages the new series entering circulation gradually in the early 2030s and states that existing banknotes will remain valid alongside it.",
         "For account customers, banknote design and access to cash are separate issues. An account's ATM conditions, branch services and card format determine how practical cash access is today.",
         "Our view: a story about a future series is not a reason to pay someone to replace existing notes. When comparing a digital account, consider the cash withdrawals you need and the charges or access restrictions that may apply. The survey milestone concerns future design choices, rather than an immediate change to a bank's cash services."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "ecb-tips-pix-feasibility-september-2026",
@@ -164,7 +174,8 @@
         "The stated ambition is to facilitate faster and potentially cheaper cross-border payments. A feasibility assessment, however, is not the same as a completed connection or a retail service available in a banking app.",
         "For someone sending money abroad, speed is only one part of the comparison. Currency conversion, the amount received and any intermediary charges can also affect the result.",
         "Our view: compare services that are actually available for the relevant destination and currency. Ask for the total amount debited and the expected amount received. An infrastructure announcement is useful evidence of direction, but cannot establish the final exchange rate, customer fee or launch date of a future transfer product."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "european-bank-risk-dashboard-q2-2026",
@@ -179,7 +190,8 @@
         "The non-performing loan ratio stood at 1.8%. The authority also highlighted geopolitical and macroeconomic uncertainty, and differences between countries and portfolios. The dashboard describes the sector rather than giving every bank an identical assessment.",
         "That distinction matters when choosing an account. A positive aggregate result is useful background, but it does not identify the legal entity behind a product or explain its contractual protections.",
         "Our view: keep institutional identity, account conditions and customer service in the comparison. A general sector dashboard cannot tell you whether an app fits your needs, what an overseas withdrawal costs or how an individual complaint would be handled. Strong averages should inform context, rather than replace product research."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "digital-euro-innovation-september-2026",
@@ -194,7 +206,8 @@
         "The two workstreams cover practical experimentation and exploration of technologies for possible future releases. The ECB says an issuance decision would follow the adoption of the relevant EU legislation; preparation does not itself settle that decision.",
         "This wider involvement matters because a payment method needs to work for people accepting money as well as those sending it. Useful design must address ordinary transactions, rather than technical demonstrations alone.",
         "Our view: judge innovation announcements by the problem they aim to solve and the evidence that follows. Potential features should remain clearly labelled as potential. They should not be mixed into a current-account comparison as if every customer could already use them or as proof that a particular account is better."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eba-work-programme-2027",
@@ -209,7 +222,8 @@
         "The announced agenda includes preparation for the new payment services framework, crisis-management and deposit-insurance reforms, supervisory convergence, and continuing activity under DORA and MiCA. A work programme describes planned activity; it does not make every item an immediately applicable customer rule.",
         "For a retail customer, dates and legal status are essential. A consultation, a final technical standard and a rule that already applies to an account are different stages.",
         "Our view: coverage of banking regulation should state which stage has been reached and avoid promising benefits before they exist. Account comparisons still need the provider's current documents. The programme helps readers follow the direction of supervision without replacing the terms that govern an account today."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "usdc-significant-token-october-2026",
@@ -224,7 +238,8 @@
         "The announcement schedules dual supervision from 12 November 2026. Certain responsibilities, including areas concerning reserves, liquidity and redemption planning, move to the EBA, while other areas remain with France's ACPR.",
         "A significant-token classification describes regulatory treatment. It should not be presented as a recommendation to buy the token or as evidence that it is interchangeable with a euro current account.",
         "Our view: customers should identify exactly what they hold, who owes them money and which terms apply before comparing digital-finance products. A banking app can contain different kinds of products. A supervisory milestone is a reason to read the details, rather than a shortcut around understanding the product and its risks."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "digital-euro-network-providers-october-2026",
@@ -239,7 +254,8 @@
         "The connectivity contracts are part of preparation for the digital euro pilot and for a possible future issuance. The first-ranked provider's contract already covers the connectivity needed for the pilot, while the second provider is due to start in May 2027. The ECB says both groups should be ready from 2029 for a potential full service, subject to a future issuance decision.",
         "For bank customers, this is infrastructure news rather than a new account that can be opened today. Commercial banks and other payment service providers would still be the customer-facing layer if a digital euro is eventually issued.",
         "Our view: the selection is a concrete sign that the project is moving from design work into operational preparation. It does not change the terms of today's current accounts, cards or savings products, so customers should continue to compare those products on their existing fees, access and protections."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "intesa-mps-offer-goes-ahead-october-2026",
@@ -254,7 +270,8 @@
         "The transaction is still a corporate process rather than a completed integration of the two retail banks. Intesa's announcement explains that the offer continues under the applicable Italian takeover rules and that further steps remain before control is completed.",
         "For retail customers, a takeover announcement does not by itself change an account tariff, deposit rate or branch arrangement. Any customer-facing changes would need to be communicated through the banks' normal product and contractual channels.",
         "Our view: the transaction is worth following because it could reshape one of Europe's largest national banking markets. Until there are concrete product changes, BankRanking will keep comparing Intesa and MPS products on the terms actually published for customers rather than assuming future synergies."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "ecb-rates-unchanged-october-2026",
@@ -269,7 +286,8 @@
         "The decision followed the 25 basis-point increase announced in September. The ECB said higher energy prices were creating upside risks to inflation and downside risks to growth, while financing conditions had tightened.",
         "Savings rates are not mechanically equal to the ECB deposit facility rate. Banks set retail deposit pricing according to their own funding needs, competition, product design and promotional strategy, so the spread between policy rates and a specific savings account can be substantial.",
         "Our view: for savers, the useful response is to compare the actual annual rate, how long it lasts, balance caps and withdrawal conditions rather than infer a return from the policy rate alone. For borrowers, the policy environment can influence funding costs but does not determine the price of an individual loan."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eu-bank-assets-capital-ecb-november-2026",
@@ -284,7 +302,8 @@
         "The release also reports an aggregate non-performing loans ratio of 1.99% and a Common Equity Tier 1 capital ratio of 16.43%. Its return-on-equity figure was 5.31% for the first six months of 2026 and should not be read as an annualised rate.",
         "For people comparing bank accounts, system-wide assets and capital ratios help explain financial-sector conditions, but cannot substitute for checking the specific institution, applicable deposit-guarantee arrangement, contractual account conditions and fees.",
         "Our reading: the data are a useful background measure of EU banking resilience. They do not show that one retail account is safer or better priced than another. Use bank-level information and the official account tariff when making a practical choice."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eba-internal-governance-guidelines-november-2026",
@@ -299,7 +318,8 @@
         "The guidance addresses the mapping of responsibilities for management bodies and key function holders, organisational arrangements, conflicts of interest and internal control functions. The revised text also covers governance considerations for third-country branches.",
         "These are governance and supervisory standards. Their publication does not itself amend the price of a current account, create a new deposit product, or change a published retail welcome-bonus deadline.",
         "Our view: stronger, more clearly assigned governance responsibilities can be relevant to how banks control operational risks. Retail customers should still judge the particular banking service using its current contractual terms and availability."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "euro-area-household-deposit-rates-september-2026",
@@ -314,7 +334,8 @@
         "For new household deposits with a maturity of up to one year, the reported rate increased by 20 basis points to 2.33%. The corporate equivalent for new deposits with an agreed maturity rose to 2.48%, demonstrating that pricing differs across deposit types and customer groups.",
         "These are weighted euro-area aggregates, not the interest rate offered by every bank. A promotional deposit may pay more and impose a maximum balance, a new-customer condition or an early-withdrawal rule.",
         "Our view: compare annualised rates alongside the term, minimum and maximum balances, fees, tax treatment and consequences of early withdrawal. The headline interest rate alone is not a complete savings-account comparison."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "ecb-capital-requirements-supervision-2027",
@@ -329,7 +350,8 @@
         "The combined Common Equity Tier 1 requirement and guidance for 2027 was broadly unchanged at 11.3% of risk-weighted assets, versus 11.2% for 2026. The ECB reported that the banks remained generally well capitalised and liquid, but identified operational and technology risks as areas requiring closer supervision.",
         "The priorities focus on resilience to geopolitical and macro-financial shocks, cyber threats, reliance on third-party providers and the risks associated with banks’ use of AI. This does not mean an immediate change to a customer’s current account fee or the interest on a savings deposit.",
         "For customers, the practical questions remain whether their bank provides reliable digital services, clear information about complaints and product fees, and robust security. Supervisory capital requirements are a bank-level safeguard, not a personal savings rate or a guarantee that every service disruption can be prevented."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eba-eu-banking-risk-assessment-november-2026",
@@ -344,7 +366,8 @@
         "The EBA also highlighted cyber threats, fraud, dependencies on technology suppliers, and vulnerabilities among some borrowers. It noted that banks are using more advanced AI models to improve productivity, while introducing new operational and governance challenges.",
         "For a retail banking customer, sector-wide resilience should not be read as a promise that a particular bank will never change fees or experience an outage. Individual deposit protection and the product contract are separate from the risk assessment.",
         "When comparing accounts, check deposit guarantee coverage, verified maintenance and card fees, how the bank responds to fraud, and whether access to cash and payments meets your needs. The report is a useful industry-wide snapshot rather than a rating of individual savings products."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "ecb-financial-stability-review-ai-november-2026",
@@ -359,7 +382,8 @@
         "According to the ECB, euro area banks entered this period with strong profitability, capital and liquidity. Nevertheless, a sharp market repricing or a macroeconomic shock could still transmit stress through banks and non-bank financial institutions.",
         "The warning does not forecast a collapse in banking services or imply that all savings products are equally risky. It examines interconnected financial markets, which is a broader question than whether a current account has a monthly maintenance fee.",
         "For savers, the useful response is to distinguish deposits from investments, understand the legal protection applying to each, and look beyond promotional interest rates. Risk assessments should inform questions, not encourage decisions based on alarming headlines alone."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eu-clears-unicredit-commerzbank-acquisition-november-2026",
@@ -374,7 +398,8 @@
         "In reviewing the German market, the Commission examined overlaps between Commerzbank and UniCredit’s German business, including HypoVereinsbank. It found that customers would retain alternatives across the main retail and corporate banking services.",
         "Merger clearance is a regulatory milestone, not proof that the proposed acquisition has already closed or that customers’ account terms have changed. Further corporate and other regulatory steps may still matter.",
         "Account holders should follow official bank communications about any eventual operational integration and contractual changes. A merger headline by itself is not a reason to assume that a current account has been discontinued or that a deposit guarantee arrangement has immediately changed."
-      ]
+      ],
+      "published": "2026-11-23"
     },
     {
       "slug": "eba-non-eu-banks-market-share-november-2026",
@@ -389,7 +414,278 @@
         "It reported that non-EU banking group subsidiaries accounted for 10.22% of total EU banking assets at the end of 2025, compared with 9.8% a year earlier. The EBA also noted that foreign-currency funding represented 25.3% of EU bank funding, up from 24.8% at the end of 2024.",
         "These figures describe the structure and funding of the wider banking system. They do not directly measure the quality of an individual current account, and a foreign-owned bank is not automatically a less secure option.",
         "When comparing banks across Europe, consider which legal entity actually holds the deposit, the deposit guarantee scheme applicable to it, and the account’s current fees. The banking group’s country of origin is not a substitute for those checks."
-      ]
+      ],
+      "published": "2026-11-23"
+    },
+    {
+      "slug": "ecb-december-2026-interest-rates",
+      "eventDate": "2026-12-17",
+      "published": "2026-12-19",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+      "sourceName": "European Central Bank",
+      "category": "Euro area",
+      "title": "ECB raises rates by a quarter point ahead of Christmas",
+      "summary": "The ECB’s deposit rate will rise to 2.75% on 23 December. How quickly could the change reach your savings account?",
+      "subheads": [
+        "Three rates change on 23 December",
+        "What to look for in your savings account"
+      ],
+      "paragraphs": [
+        "On 17 December the European Central Bank announced a rise of 0.25 percentage points in each of its three policy rates. Banks will earn 2.75% on overnight deposits with the ECB. The main refinancing rate will reach 2.90% and the marginal lending rate 3.15%.",
+        "The ECB cited persistently high energy prices. Its December projections put average euro area inflation at 3.1% in 2027, falling to 2% in 2029. The Governing Council left the next rate decision open.",
+        "Banks set their own retail rates. If your account tracks a benchmark, look for its name, the margin and the next reset date in the contract. For a fixed-term deposit, check the rate that applies at renewal.",
+        "What would a rise of the same size mean in euros? On a steady €10,000 balance, an extra 0.25 percentage points for a full year would add €25 in gross interest, before tax and without compounding. Your bank may change its rate by a different amount or leave it unchanged."
+      ],
+      "translations": {
+        "pl": {
+          "category": "Strefa euro",
+          "title": "EBC podnosi stopy o 0,25 pkt proc. tuż przed świętami",
+          "summary": "23 grudnia stopa depozytowa EBC wzrośnie do 2,75%. Kiedy taką zmianę można odczuć na koncie oszczędnościowym?",
+          "subheads": [
+            "Od 23 grudnia zmienią się trzy stopy",
+            "Co sprawdzić w umowie z bankiem?"
+          ],
+          "paragraphs": [
+            "17 grudnia Europejski Bank Centralny ogłosił podwyżkę trzech podstawowych stóp o 0,25 pkt proc. Banki dostaną 2,75% w skali roku od środków, które zostawiają w EBC na noc. Stopa podstawowych operacji refinansujących wzrośnie do 2,90%, a kredytu w banku centralnym do 3,15%.",
+            "EBC wskazał na utrzymujące się wysokie ceny energii. Według grudniowej prognozy średnia inflacja w strefie euro wyniesie 3,1% w 2027 r. i spadnie do 2% w 2029 r. Rada Prezesów pozostawiła otwartą kwestię kolejnego ruchu.",
+            "Banki samodzielnie ustalają oprocentowanie oszczędności. Jeśli zależy ono od wskaźnika referencyjnego, w umowie znajdziesz jego nazwę, marżę i termin przeliczenia. Przy lokacie o stałym oprocentowaniu warto sprawdzić stawkę na kolejny okres.",
+            "Ile dałaby identyczna podwyżka? Przy niezmiennym saldzie 10 000 € dodatkowe 0,25 pkt proc. przez cały rok oznaczałoby 25 € odsetek brutto bez kapitalizacji. Twój bank może zmienić stawkę o inną wartość lub pozostawić ją bez zmian."
+          ]
+        },
+        "es": {
+          "category": "Zona del euro",
+          "title": "El BCE sube los tipos un cuarto de punto antes de Navidad",
+          "summary": "El tipo de la facilidad de depósito subirá al 2,75 % el 23 de diciembre. ¿Cuándo podría notarse en una cuenta de ahorro?",
+          "subheads": [
+            "Tres cambios a partir del 23 de diciembre",
+            "Qué mirar en el contrato de la cuenta"
+          ],
+          "paragraphs": [
+            "El 17 de diciembre, el Banco Central Europeo anunció una subida de 0,25 puntos porcentuales en sus tres tipos oficiales. Los bancos recibirán un 2,75 % anual por sus depósitos a un día en el BCE. El tipo de las operaciones principales de financiación pasará al 2,90 % y el de la facilidad marginal de crédito, al 3,15 %.",
+            "El BCE destacó la persistencia de los elevados precios de la energía. Sus proyecciones de diciembre sitúan la inflación media de la zona del euro en el 3,1 % en 2027 y en el 2 % en 2029. El Consejo de Gobierno deja abierta su próxima decisión.",
+            "Cada banco fija la remuneración de sus cuentas. Si depende de un índice de referencia, conviene localizar en el contrato el índice, el diferencial y la fecha de revisión. En un depósito a tipo fijo, interesa conocer el tipo aplicable al renovar.",
+            "¿Cuánto supondría una subida idéntica? Para un saldo constante de 10.000 €, un aumento de 0,25 puntos durante un año completo aportaría 25 € brutos adicionales sin capitalizar los intereses. El banco podría aplicar un cambio distinto o mantener el tipo actual."
+          ]
+        },
+        "it": {
+          "category": "Area euro",
+          "title": "La BCE alza i tassi di un quarto di punto prima di Natale",
+          "summary": "Dal 23 dicembre il tasso sui depositi presso la BCE salirà al 2,75%. Quando potrebbe cambiare il rendimento dei risparmi?",
+          "subheads": [
+            "Tre nuovi tassi dal 23 dicembre",
+            "Cosa controllare nel contratto"
+          ],
+          "paragraphs": [
+            "Il 17 dicembre la Banca centrale europea ha annunciato un aumento di 0,25 punti percentuali per tutti e tre i tassi ufficiali. Le banche riceveranno il 2,75% annuo sui depositi overnight presso la BCE. Il tasso sulle operazioni di rifinanziamento principali salirà al 2,90% e quello sulle operazioni marginali al 3,15%.",
+            "La BCE ha richiamato il persistere di prezzi elevati dell’energia. Le proiezioni di dicembre indicano un’inflazione media nell’area euro del 3,1% nel 2027 e del 2% nel 2029. Il Consiglio direttivo lascia aperta la prossima decisione.",
+            "Ogni banca stabilisce i tassi offerti ai risparmiatori. Se il rendimento è indicizzato, cerca nel contratto il parametro, lo scarto applicato e la data di revisione. Per un deposito a tasso fisso conta il tasso previsto al rinnovo.",
+            "Quanto varrebbe un rialzo identico? Su un saldo costante di 10.000 €, un aumento di 0,25 punti per un anno intero aggiungerebbe 25 € lordi di interessi, senza capitalizzazione. La banca potrebbe scegliere una variazione diversa o lasciare invariato il tasso."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "poland-elixir-christmas-transfers-2026",
+      "eventDate": "2026-12-16",
+      "published": "2026-12-19",
+      "source": "https://www.kir.pl/aktualnosci/Jak-b%C4%99d%C4%85-realizowane-przelewy-w-okresie-swiateczno-noworocznym,2102",
+      "sourceName": "KIR",
+      "category": "Poland · Transfers",
+      "title": "Will your bank transfer arrive before Christmas in Poland?",
+      "summary": "A regular złoty transfer that misses the last Elixir session on 23 December will have to wait until 28 December.",
+      "subheads": [
+        "Two dates to mark in December",
+        "What if the payment is urgent?"
+      ],
+      "paragraphs": [
+        "KIR, Poland’s clearing operator, says the last standard Elixir session before Christmas is at 16:00 on 23 December. Individual banks can stop accepting same-day orders earlier. Check your bank’s outgoing transfer times if a payment is due before Christmas Eve.",
+        "On 31 December Elixir will run just two sessions, at 09:30 and 13:30. Standard interbank payments in złoty that miss the second session will clear on 4 January 2027. All times are local to Poland.",
+        "Express Elixir operates around the clock, including on holidays. Check whether both banks support the service and look at the fee and transfer limit shown by your bank before confirming.",
+        "Euro transfers follow a separate calendar. Euro Elixir will run its usual six sessions on both 24 and 31 December, with breaks on 25–26 December and 1 January."
+      ],
+      "translations": {
+        "pl": {
+          "category": "Polska · Przelewy",
+          "title": "Czy przelew dotrze przed Wigilią? KIR podaje terminy",
+          "summary": "Zwykły przelew międzybankowy w złotych, który nie zdąży na ostatnią sesję 23 grudnia, poczeka do 28 grudnia.",
+          "subheads": [
+            "Dwie ważne daty w grudniu",
+            "Co zrobić, jeśli płatność jest pilna?"
+          ],
+          "paragraphs": [
+            "Według KIR ostatnia przed świętami sesja systemu Elixir odbędzie się 23 grudnia o 16.00. Twój bank może zamknąć listę przelewów wychodzących wcześniej. Jeśli pieniądze mają dotrzeć przed Wigilią, sprawdź godzinę ostatniej sesji wychodzącej w swoim banku.",
+            "W sylwestra Elixir przeprowadzi tylko dwie sesje, o 9.30 i 13.30. Zwykłe przelewy międzybankowe w złotych, które nie trafią na drugą sesję, zostaną rozliczone 4 stycznia 2027 r. Wszystkie godziny podano według czasu polskiego.",
+            "Express Elixir działa przez całą dobę, również w święta. Przed zatwierdzeniem przelewu sprawdź, czy oba banki obsługują tę usługę oraz jaki limit i opłatę stosuje Twój bank.",
+            "Przelewy w euro mają osobny kalendarz. Euro Elixir przeprowadzi po sześć sesji 24 i 31 grudnia. System będzie miał przerwę 25 i 26 grudnia oraz 1 stycznia."
+          ]
+        },
+        "es": {
+          "category": "Polonia · Transferencias",
+          "title": "¿Llegará tu transferencia antes de Navidad en Polonia?",
+          "summary": "Una transferencia ordinaria en eslotis que pierda la última sesión de Elixir del 23 de diciembre tendrá que esperar al día 28.",
+          "subheads": [
+            "Dos fechas clave en diciembre",
+            "¿Y si el pago es urgente?"
+          ],
+          "paragraphs": [
+            "KIR, el operador polaco de compensación, ha fijado la última sesión de Elixir antes de Navidad para el 23 de diciembre a las 16:00. Cada banco puede cerrar antes la recepción de órdenes para ese día. Si el dinero debe llegar antes de Nochebuena, consulta la hora de corte de tu entidad.",
+            "El 31 de diciembre solo habrá dos sesiones, a las 9:30 y a las 13:30. Las transferencias interbancarias ordinarias en eslotis que pierdan la segunda sesión se compensarán el 4 de enero de 2027. Todas las horas corresponden a Polonia.",
+            "Express Elixir funciona las 24 horas, también en festivos. Antes de confirmar, comprueba si ambos bancos ofrecen el servicio y revisa la comisión y el límite de tu entidad.",
+            "Las transferencias en euros siguen otro calendario. Euro Elixir mantendrá sus seis sesiones habituales tanto el 24 como el 31 de diciembre. El servicio se interrumpirá el 25 y 26 de diciembre y el 1 de enero."
+          ]
+        },
+        "it": {
+          "category": "Polonia · Bonifici",
+          "title": "Il bonifico arriverà prima di Natale in Polonia?",
+          "summary": "Un bonifico ordinario in zloty che salta l’ultima sessione di Elixir del 23 dicembre dovrà attendere il 28 dicembre.",
+          "subheads": [
+            "Due date da segnare a dicembre",
+            "E se il pagamento è urgente?"
+          ],
+          "paragraphs": [
+            "KIR, il gestore polacco del sistema di compensazione, ha fissato l’ultima sessione di Elixir prima di Natale alle 16:00 del 23 dicembre. Le banche possono chiudere prima la raccolta degli ordini in giornata. Se il denaro deve arrivare prima della Vigilia, controlla l’orario limite della tua banca.",
+            "Il 31 dicembre ci saranno solo due sessioni, alle 9:30 e alle 13:30. I bonifici interbancari ordinari in zloty che saltano la seconda sessione saranno regolati il 4 gennaio 2027. Gli orari indicati sono quelli polacchi.",
+            "Express Elixir è operativo 24 ore su 24, anche nei giorni festivi. Prima di confermare, verifica se entrambe le banche offrono il servizio e controlla la commissione e il limite previsti dalla tua banca.",
+            "I bonifici in euro seguono un calendario diverso. Euro Elixir manterrà le sei sessioni abituali sia il 24 sia il 31 dicembre. Il servizio si fermerà il 25 e il 26 dicembre e il 1° gennaio."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "spain-redsys-card-security-december-2026",
+      "eventDate": "2026-12-16",
+      "published": "2026-12-19",
+      "source": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-120.pdf",
+      "sourceName": "Banco de España · PDF",
+      "category": "Spain · Card security",
+      "title": "Redsys incident in Spain: when should banks replace cards?",
+      "summary": "Banco de España has asked card issuers to assess which customers could face fraud and contact those at significant financial risk individually.",
+      "subheads": [
+        "Who might hear from their bank?",
+        "How to check a message"
+      ],
+      "paragraphs": [
+        "On 16 December, Spain’s central bank published guidance after a security incident at payment processor Redsys. The potential exposure of card details was still under assessment when the guidance came out.",
+        "Issuers should identify which cards and data could be affected. Even if no suspicious charge has appeared, the bank should consider preventive blocking or replacement where the risk of fraud is significant.",
+        "A notice should explain what happened, what the bank has done and how to contact it safely. If you receive an unexpected message, open the banking app yourself. Keep passwords and one-time codes private.",
+        "If the bank issues a replacement, confirm the delivery address through an official channel. Check which recurring payments use the old card so that a subscription or bill does not go unpaid."
+      ],
+      "translations": {
+        "pl": {
+          "category": "Hiszpania · Bezpieczeństwo kart",
+          "title": "Incydent w Redsys. Kiedy bank powinien wymienić kartę?",
+          "summary": "Banco de España zaleca bankom, by oceniły ryzyko oszustwa i indywidualnie powiadomiły klientów, którym grożą znaczne straty finansowe.",
+          "subheads": [
+            "Kto może dostać wiadomość z banku?",
+            "Jak sprawdzić wiadomość?"
+          ],
+          "paragraphs": [
+            "16 grudnia hiszpański bank centralny wydał zalecenia po incydencie u operatora płatności Redsys. W chwili publikacji nadal trwało ustalanie, jakie dane kart mogły zostać ujawnione.",
+            "Banki powinny ustalić, których kart i danych dotyczy ryzyko. Nawet jeśli na rachunku nie pojawiła się podejrzana transakcja, przy znacznym ryzyku oszustwa bank powinien rozważyć zapobiegawczą blokadę lub wymianę karty.",
+            "Powiadomienie powinno wyjaśniać, co się stało, jakie działania podjął bank i jak bezpiecznie się z nim skontaktować. Jeśli otrzymasz niespodziewaną wiadomość, otwórz samodzielnie aplikację banku. Zachowaj dla siebie hasła i kody jednorazowe.",
+            "Przy wymianie karty potwierdź adres wysyłki oficjalnym kanałem banku. Sprawdź też, które rachunki i abonamenty opłacasz starą kartą, żeby uniknąć przerwy w płatnościach."
+          ]
+        },
+        "es": {
+          "category": "España · Seguridad",
+          "title": "Incidente en Redsys: ¿cuándo debe el banco cambiar tu tarjeta?",
+          "summary": "El Banco de España pide a los emisores que evalúen el riesgo de fraude y den prioridad al aviso individual cuando exista un riesgo financiero significativo.",
+          "subheads": [
+            "¿A quién podría avisar el banco?",
+            "Cómo comprobar un aviso"
+          ],
+          "paragraphs": [
+            "El 16 de diciembre, el Banco de España publicó orientaciones tras el incidente de seguridad en Redsys. En ese momento seguía pendiente determinar el alcance de la posible exposición de datos de tarjetas.",
+            "Las entidades deben identificar las tarjetas y los datos que podrían estar afectados. Aunque aún no se haya detectado un cargo sospechoso, si existe un riesgo significativo de fraude, conviene valorar el bloqueo o la sustitución preventiva de la tarjeta.",
+            "La comunicación debe explicar qué ha pasado, qué medidas ha tomado la entidad y cómo contactar con ella de forma segura. Si recibes un mensaje inesperado, abre tú mismo la aplicación del banco. Mantén en secreto tus claves y códigos de un solo uso.",
+            "Si te cambian la tarjeta, confirma la dirección de entrega por un canal oficial. Revisa qué suscripciones y recibos se cargan a la tarjeta anterior para evitar interrupciones."
+          ]
+        },
+        "it": {
+          "category": "Spagna · Sicurezza",
+          "title": "Caso Redsys in Spagna, quando va sostituita la carta?",
+          "summary": "Il Banco de España invita gli emittenti a valutare il rischio di frode e a dare priorità agli avvisi individuali in caso di rischio finanziario significativo.",
+          "subheads": [
+            "Chi potrebbe ricevere un avviso?",
+            "Come verificare un messaggio"
+          ],
+          "paragraphs": [
+            "Il 16 dicembre la banca centrale spagnola ha pubblicato indicazioni dopo un incidente di sicurezza presso il gestore dei pagamenti Redsys. Al momento della pubblicazione erano ancora in corso le verifiche sulla possibile esposizione dei dati delle carte.",
+            "Gli emittenti dovrebbero identificare le carte e i dati potenzialmente coinvolti. Anche in assenza di addebiti sospetti, se il rischio di frode è significativo, la banca dovrebbe valutare il blocco o la sostituzione preventiva.",
+            "L’avviso dovrebbe chiarire cosa è successo, quali misure ha preso la banca e come contattarla in sicurezza. Se ricevi un messaggio inatteso, apri direttamente l’app della banca. Tieni per te password e codici monouso.",
+            "In caso di sostituzione, conferma l’indirizzo di consegna tramite un canale ufficiale. Controlla gli abbonamenti e i pagamenti ricorrenti associati alla vecchia carta per evitare interruzioni."
+          ]
+        }
+      }
+    },
+    {
+      "slug": "italy-inflation-savings-outlook-december-2026",
+      "eventDate": "2026-12-18",
+      "published": "2026-12-19",
+      "source": "https://www.bancaditalia.it/pubblicazioni/proiezioni-macroeconomiche/2026/Proiezioni-macroeconomiche-Italia-dicembre-2026.pdf",
+      "sourceName": "Banca d’Italia · PDF",
+      "category": "Italy · Savings",
+      "title": "Bank of Italy forecasts 2.8% inflation in 2027",
+      "summary": "The central bank expects Italy’s household saving rate to start recovering in 2027 after a decline this year.",
+      "subheads": [
+        "Prices and household budgets",
+        "How far will your savings go?"
+      ],
+      "paragraphs": [
+        "On 18 December the Bank of Italy estimated average consumer price inflation at 3.4% in 2026. Its central forecast puts the rate at 2.8% in 2027 and below 2% in both 2028 and 2029.",
+        "Higher energy costs have squeezed the purchasing power of household incomes. The bank expects household spending to grow by just 0.3% in 2027, compared with 1% in 2026. It sees the share of income set aside as savings rising gradually over the next three years.",
+        "A basket of goods costing €1,000 on average in 2026 would cost €1,028 on average in 2027 if its price rose by 2.8%. Your own spending mix could give a different result.",
+        "When comparing deposits, work out how much interest you would keep after fees and taxes over the same period. Energy prices are among the uncertainties that could change the inflation forecast."
+      ],
+      "translations": {
+        "pl": {
+          "category": "Włochy · Oszczędności",
+          "title": "Bank Włoch prognozuje 2,8% inflacji w 2027 roku",
+          "summary": "Po tegorocznym spadku włoskie gospodarstwa domowe od 2027 r. mają znów odkładać coraz większą część dochodów.",
+          "subheads": [
+            "Ceny i domowe budżety",
+            "Co będzie można kupić za oszczędności?"
+          ],
+          "paragraphs": [
+            "18 grudnia Bank Włoch oszacował średnioroczną inflację konsumencką w 2026 r. na 3,4%. W podstawowym scenariuszu na 2027 r. przewiduje 2,8%, a w latach 2028 i 2029 poniżej 2%.",
+            "Wyższe ceny energii obniżyły siłę nabywczą dochodów gospodarstw domowych. Według banku ich wydatki wzrosną w 2027 r. tylko o 0,3%, wobec 1% w 2026 r. Przez kolejne trzy lata ma stopniowo rosnąć udział oszczędności w dochodach.",
+            "Gdyby koszyk produktów, który w 2026 r. kosztował średnio 1000 €, podrożał o 2,8%, w 2027 r. trzeba byłoby zapłacić za niego średnio 1028 €. W konkretnym gospodarstwie wynik zależy od struktury zakupów.",
+            "Porównując lokaty, warto obliczyć, ile odsetek zostanie po opłatach i podatkach w tym samym okresie. Prognoza inflacji może się zmienić między innymi pod wpływem cen energii."
+          ]
+        },
+        "es": {
+          "category": "Italia · Ahorro",
+          "title": "El Banco de Italia prevé una inflación del 2,8 % en 2027",
+          "summary": "Tras el descenso de este año, el banco central espera que los hogares italianos vuelvan a ahorrar una proporción mayor de sus ingresos a partir de 2027.",
+          "subheads": [
+            "Precios y presupuestos familiares",
+            "¿Qué podrás comprar con tus ahorros?"
+          ],
+          "paragraphs": [
+            "El 18 de diciembre, el Banco de Italia estimó que la inflación media de 2026 se situará en el 3,4 %. Su escenario central prevé un 2,8 % para 2027 y tasas inferiores al 2 % tanto en 2028 como en 2029.",
+            "El encarecimiento de la energía ha reducido el poder adquisitivo de los hogares. El banco prevé que el gasto familiar crezca apenas un 0,3 % en 2027, frente al 1 % en 2026. La tasa de ahorro se recuperaría gradualmente durante los próximos tres años.",
+            "Una cesta de productos que en 2026 costara de media 1.000 € pasaría a costar 1.028 € de media en 2027 si su precio subiera un 2,8 %. El resultado de cada hogar dependerá de sus compras habituales.",
+            "Para comparar depósitos, calcula los intereses que conservarías tras descontar comisiones e impuestos durante el mismo periodo. Los precios energéticos son uno de los factores que podrían alterar la previsión de inflación."
+          ]
+        },
+        "it": {
+          "category": "Italia · Risparmio",
+          "title": "Banca d’Italia prevede un’inflazione al 2,8% nel 2027",
+          "summary": "Dopo il calo di quest’anno, dal 2027 le famiglie italiane dovrebbero tornare a risparmiare una quota crescente del reddito.",
+          "subheads": [
+            "Prezzi e bilanci familiari",
+            "Quanto varranno i risparmi?"
+          ],
+          "paragraphs": [
+            "Il 18 dicembre la Banca d’Italia ha stimato un’inflazione media al consumo del 3,4% per il 2026. Lo scenario di base indica il 2,8% nel 2027 e valori inferiori al 2% sia nel 2028 sia nel 2029.",
+            "Il rincaro dell’energia ha ridotto il potere d’acquisto delle famiglie. La banca prevede che la spesa familiare cresca appena dello 0,3% nel 2027, contro l’1% del 2026. Il tasso di risparmio dovrebbe risalire gradualmente nei prossimi tre anni.",
+            "Un paniere di prodotti che nel 2026 costava in media 1.000 € costerebbe in media 1.028 € nel 2027 se i prezzi salissero del 2,8%. Per ogni famiglia il risultato dipenderà dalle abitudini di acquisto.",
+            "Per confrontare i depositi, calcola quanti interessi ti resterebbero dopo spese e imposte nello stesso periodo. I prezzi dell’energia sono tra i fattori che potrebbero modificare le previsioni sull’inflazione."
+          ]
+        }
+      },
+      "cover": "2.8%",
+      "caption": "Italy · Inflation forecast for 2027"
     }
   ]
 }
